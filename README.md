@@ -1,56 +1,108 @@
-# Microsoft-Entra-ID---Manage-User-Roles
+<h1>Microsoft Entra ID: User &amp; Role Management Lab <br/><a href="https://github.com/YOUR-USERNAME">Identity &amp; Access Management</a>, <a href="https://www.linkedin.com/in/YOUR-PROFILE/">Cloud Security</a>, <a href="https://learn.microsoft.com/entra/">Microsoft Entra</a></h1>
 
-<h1>Hi, I'm Josh! <br/><a href="https://github.com/joshmadakor1">Programmer</a>, <a href="https://www.linkedin.com/in/joshmadakor/">Cybersecurity Professional</a>, <a href="https://www.youtube.com/c/joshmadakor">YouTuber</a></h1>
+- A beginner-friendly write-up of a hands-on lab
+- Focused on practicing how to manage identities in Microsoft Entra ID
 
-<h2>👨‍💻 Software Development Projects:</h2>
+> **Note:** This lab ran in a temporary training tenant provided with the course. It expired when the class ended, so nothing here touches a real organization. All names, domains, and passwords in this repo are fake placeholders.
 
-- <b>Data Structures and Algorithms Practice (AlgoExpert)</b>
-  - [Praciting DS & Algos in Python](https://github.com/joshmadakor1/Algorithms-Practice)
-- <b>Full Stack Web App (React, NodeJS, Azure, and Machine Learning Components)</b>
-  - [Image Analysis Middleware](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964) <b><i>(Potentially NSFW)</b></i>
-- <b>PowerShell</b>
-  - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
-  - [JWipe (Disk Wiping Utility)](https://github.com/joshmadakor1/Jwipe.PowerShell)
-  - [Active Directory Bulk User Creation](https://github.com/joshmadakor1/AD_PS)
-  - [FIM (File Integrity Monitor)](https://github.com/joshmadakor1/PowerShell-Integrity-FIM)
-- <b>C# (.NET Desktop Applications)</b>
-  - [Ransomware Proof of Concept (Encrypter)](https://github.com/joshmadakor1/EncrypterPOC)
-  - [Ransomware Proof of Concept (Decrypter)](https://github.com/joshmadakor1/DecrypterPOC)
-  - [Keylogger with Email Capability](https://github.com/joshmadakor1/Key-Logger-With-Email)
-- <b>Python</b>
-  - [Package Delivery Application (Datastructures and Algorithms Demo)](https://github.com/joshmadakor1/Package-Delivery-Pathfinding-Algorithm)
+<h2>📑 Table of Contents</h2>
 
-<h2>📺 Popular YouTube Videos</h2>
+- [Summary](#-summary)
+- [Skills Demonstrated](#-skills-demonstrated)
+- [Tools Used](#-tools-used)
+- [Lab Exercises](#-lab-exercises)
+- [Repo Structure](#-repo-structure)
+- [Key Takeaways](#-key-takeaways)
+- [What I'd Do Differently in Production](#-what-id-do-differently-in-production)
+- [Glossary](#-glossary)
 
-- [How to get into Cybersecurity Starting From Zero](https://www.youtube.com/watch?v=a83ASGn_V_s)
-- [A Day in the Life of a Cybersecurity Anayst](https://www.youtube.com/watch?v=uHy3oM7NnoU)
-- [How to Create a KeyLogger (C#)](https://www.youtube.com/watch?v=N-L9hklSlNk)
-- [Ransomware Demonstration (C#)](https://www.youtube.com/watch?v=OfvdQeh79s0)
-- [Is WGU Legit?](https://www.youtube.com/watch?v=E2MwRWxDBkA)
+<h2>📝 Summary</h2>
+
+I worked through six exercises covering the user lifecycle in Entra ID:
+
+- <b>Created a user</b> in the Entra admin center
+- <b>Assigned an admin role</b> to that user, then <b>removed it</b>
+- <b>Created users in bulk</b> from a CSV file
+- <b>Deleted and restored</b> an account
+- <b>Assigned a license</b> to a user
+
+I also wrote a reusable PowerShell script for bulk user creation with Microsoft Graph.
+
+<h2>🛠️ Skills Demonstrated</h2>
+
+- Creating and managing cloud user accounts
+- Assigning and removing directory roles (RBAC)
+- Testing permissions by signing in as the user
+- Bulk provisioning with CSV and PowerShell
+- Recovering deleted accounts
+- Assigning licenses and understanding prerequisites (usage location)
+
+<h2>🧰 Tools Used</h2>
+
+- Microsoft Entra admin center
+- Microsoft 365 admin center
+- PowerShell 7 with the Microsoft Graph module
+- Notepad / a text editor for the CSV
+
+<h2>🧪 Lab Exercises</h2>
+
+- <b>User Creation &amp; Role Management</b>
+  - [Exercise 1: Create a User](docs/exercise-01-create-user.md)
+  - [Exercise 2: Assign a Role](docs/exercise-02-assign-role.md)
+  - [Exercise 3: Remove a Role](docs/exercise-03-remove-role.md)
+- <b>PowerShell (Microsoft Graph)</b>
+  - [Exercise 4: Bulk Create Users](docs/exercise-04-bulk-users.md)
+  - [bulk-create-users.ps1](scripts/bulk-create-users.ps1)
+- <b>Account Lifecycle &amp; Licensing</b>
+  - [Exercise 5: Delete and Restore a User](docs/exercise-05-delete-restore.md)
+  - [Exercise 6: Assign a License](docs/exercise-06-assign-license.md)
+
+<h2>📁 Repo Structure</h2>
+
+```
+.
+├── README.md
+├── docs/
+│   ├── exercise-01-create-user.md
+│   ├── exercise-02-assign-role.md
+│   ├── exercise-03-remove-role.md
+│   ├── exercise-04-bulk-users.md
+│   ├── exercise-05-delete-restore.md
+│   ├── exercise-06-assign-license.md
+│   └── glossary.md
+├── scripts/
+│   └── bulk-create-users.ps1
+└── data/
+    └── sample-users.csv
+```
+
+<h2>💡 Key Takeaways</h2>
+
+- A brand-new user has no admin power, and I confirmed this by testing it.
+- Roles give limited, specific permissions, so you don't need to hand out Global Administrator.
+- Scripts make repetitive work faster and more consistent than clicking through the portal.
+- Deleting a user isn't instant and permanent. There's a recovery window.
+- A license can't be assigned until the user has a usage location.
+
+<h2>🔒 What I'd Do Differently in Production</h2>
+
+- <b>Use least privilege:</b> assign the narrowest role needed, and only to people who need it.
+- <b>Use PIM for admin roles:</b> make roles eligible and time-limited instead of permanently active.
+- <b>Require MFA</b> for every account, especially admins.
+- <b>Force a password change at first sign-in</b> and never reuse one shared temporary password.
+- <b>Never hard-code or share passwords.</b> Use a secure prompt or a secrets vault.
+- <b>Add approvals and logging:</b> use a ticket for role requests and review audit logs regularly.
+- <b>Run access reviews</b> to catch stale roles and accounts.
+- <b>Test scripts on a small batch</b> before running them on a whole department.
+
+<h2>📖 Glossary</h2>
+
+See [docs/glossary.md](docs/glossary.md).
 
 <h2> 🤳 Connect with me:</h2>
 
-[<img align="left" alt="JoshMadakor | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="JoshMadakor | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="JoshMadakor | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+[<img align="left" alt="GitHub" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" />][github]
+[<img align="left" alt="LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
 
-[twitter]: https://twitter.com/joshmadakor
-[youtube]: https://www.youtube.com/c/joshmadakor
-[instagram]: https://www.instagram.com/joshmadakor/
-[linkedin]: https://linkedin.com/in/joshmadakor
-
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[github]: https://github.com/YOUR-USERNAME
+[linkedin]: https://www.linkedin.com/in/YOUR-PROFILE/
