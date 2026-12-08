@@ -22,7 +22,7 @@ In the left navigation menu, under Entra ID, select Users.
 
 On the Users page, select All users, select + New user, and then select Create new user.
 
-<img src="https://imgur.com/gallery/british-dream-f2B8LND" alt="Assigned roles menu" width="700"/>
+<img width="1320" height="693" alt="image" src="https://github.com/user-attachments/assets/81a17ca1-dc63-4173-ba0a-990224e6bc58" />
 
 Create a user with the following information:
 
@@ -33,11 +33,10 @@ Ensure the Auto-generate password option is marked.
 
 Copy the user name and the generated password to a location so you can access them in the next task.
 
+<img width="1199" height="822" alt="image" src="https://github.com/user-attachments/assets/9f711a97-589f-46c4-84c7-101945d8a404" />
 You will have to change the password upon first login to this account
 
 Select Review + Create. Then select Create on the review screen. The user is now created and registered to your organization.
-
-
 
 
 ## Result
