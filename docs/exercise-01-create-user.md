@@ -21,8 +21,8 @@ In the left navigation menu, under Entra ID, select Users.
 
 
 On the Users page, select All users, select + New user, and then select Create new user.
-![description of the image](https://i.imgur.com/abc123.png)
-https://imgur.com/gallery/british-dream-f2B8LND
+
+<img src="https://imgur.com/gallery/british-dream-f2B8LND" alt="Assigned roles menu" width="700"/>
 
 Create a user with the following information:
 
