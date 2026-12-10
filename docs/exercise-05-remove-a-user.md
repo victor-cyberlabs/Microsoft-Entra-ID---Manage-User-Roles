@@ -12,6 +12,8 @@ Delete a user account in Microsoft Entra ID so I can later practice recovering i
 ### 2. Select the user
 1. Open the **All users** list.
 2. Select the check box next to the user to delete (for example, **Chris Green**).
+<img width="1605" height="781" alt="image" src="https://github.com/user-attachments/assets/0948046e-b537-4e63-b072-ef3a6a8c2a89" />
+
 
 > **Tip:** Selecting users with the check box lets you manage multiple users at once. Clicking the user's name opens that user's page, where you only manage that one person.
 
@@ -19,6 +21,8 @@ Delete a user account in Microsoft Entra ID so I can later practice recovering i
 1. With the user selected, choose **Delete** from the menu.
 2. Review the dialog box.
 3. Select **Yes**.
+<img width="1643" height="768" alt="image" src="https://github.com/user-attachments/assets/c7a8642f-db22-4c2d-8210-015233b99c58" />
+
 
 ## Result
 - Chris Green no longer appears in the **All users** list.
