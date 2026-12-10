@@ -20,11 +20,14 @@ Use Microsoft Entra ID to give a user a limited administrator role, so they can 
 
 ### 3. Assign the role
 1. From the **Manage** menu, choose **Assigned roles**.
-2. Select **+ Add assignments**.
-3. In the dropdown, select the **Application administrator** role.
-4. Select **Next**.
-5. For **Assignment type**, mark **Active**.
-6. Select **Assign**.
+<img width="1652" height="843" alt="image" src="https://github.com/user-attachments/assets/5523c677-2c5a-479e-9a7c-0239248c8630" />
+
+3. Select **+ Add assignments**.
+4. In the dropdown, select the **Application administrator** role.
+5. Select **Next**.
+6. For **Assignment type**, mark **Active**.
+7. Select **Assign**.
+<img width="1592" height="894" alt="image" src="https://github.com/user-attachments/assets/286168c9-a4ba-49f6-98eb-dbe7f36d216a" />
 
 ## Result
 - **Application administrator** now appears in Chris Green's **Assigned roles**.
