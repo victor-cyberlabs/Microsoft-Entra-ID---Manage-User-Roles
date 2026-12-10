@@ -49,7 +49,7 @@ I also wrote a reusable PowerShell script for bulk user creation with Microsoft 
 - <b>User Creation &amp; Role Management</b>
   - [Exercise 1: Create a User](docs/exercise-01-create-user.md)
   - [Exercise 2: Assign a Role](docs/exercise-02-assign-a-role-to-a-user.md)
-  - [Exercise 3: Remove a Role](docs/exercise-03-remove-role.md)
+  - [Exercise 3: Remove a Role](docs/exercise-05-remove-a-user.md)
 - <b>PowerShell (Microsoft Graph)</b>
   - [Exercise 4: Bulk Create Users](docs/exercise-04-bulk-users.md)
   - [bulk-create-users.ps1](scripts/bulk-create-users.ps1)
